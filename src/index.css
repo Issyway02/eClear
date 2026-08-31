@@ -1,0 +1,116 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700;800&display=swap');
+@import "tailwindcss";
+
+@layer base {
+  body {
+    font-family: 'Plus Jakarta Sans', 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+    margin: 0;
+    padding: 0;
+  }
+}
+
+/* ==================================================
+   SUBTLE AMBIENT GRADIENT MOTION ANIMATION
+   ================================================== */
+.eclear-animated-bg {
+  background: linear-gradient(
+    135deg,
+    #F8FCFA 0%,
+    #F1F8F5 25%,
+    #EAF5F1 50%,
+    #F1F8F5 75%,
+    #F8FCFA 100%
+  );
+  background-size: 250% 250%;
+  animation: eclearGradientMotion 16s ease infinite;
+}
+
+@keyframes eclearGradientMotion {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+/* ==================================================
+   SIDEBAR AMBIENT BACKGROUND (A LITTLE DARKER MINT)
+   ================================================== */
+.eclear-sidebar-bg {
+  background: linear-gradient(
+    145deg,
+    #E8F3EE 0%,
+    #DFECE7 50%,
+    #D5E6E0 100%
+  );
+  background-size: 200% 200%;
+  animation: eclearSidebarMotion 14s ease infinite;
+}
+
+@keyframes eclearSidebarMotion {
+  0% {
+    background-position: 0% 40%;
+  }
+  50% {
+    background-position: 100% 60%;
+  }
+  100% {
+    background-position: 0% 40%;
+  }
+}
+
+/* ==================================================
+   UNIVERSITY E-CLEARANCE CUSTOM LOADER ANIMATION
+   ================================================== */
+.eclear-loader {
+  width: 60px;
+  aspect-ratio: 1;
+  position: relative;
+}
+
+.eclear-loader:before,
+.eclear-loader:after {
+  content: "";
+  position: absolute;
+  border-radius: 50px;
+  box-shadow: 0 0 0 3.5px inset #096349;
+  animation: l4 2.5s infinite ease-in-out;
+}
+
+.eclear-loader:after {
+  animation-delay: -1.25s;
+}
+
+@keyframes l4 {
+  0% {
+    inset: 0 35px 35px 0;
+  }
+  12.5% {
+    inset: 0 35px 0 0;
+  }
+  25% {
+    inset: 35px 35px 0 0;
+  }
+  37.5% {
+    inset: 35px 0 0 0;
+  }
+  50% {
+    inset: 35px 0 0 35px;
+  }
+  62.5% {
+    inset: 0 0 0 35px;
+  }
+  75% {
+    inset: 0 0 35px 35px;
+  }
+  87.5% {
+    inset: 0 0 35px 0;
+  }
+  100% {
+    inset: 0 35px 35px 0;
+  }
+}
